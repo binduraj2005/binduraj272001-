@@ -1,0 +1,6 @@
+{
+  "name": "Namma-Kathey",
+  "description": "An interactive history app for children sharing stories of Karnataka's local heroes, freedom fighters, and social reformers to build regional pride.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
